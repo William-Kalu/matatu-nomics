@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project Specific
+data/gtfs/
+data/route_mapping.csv
+data/route_list.csv
+data/cleaned_fares.csv
+data/final_dataset.csv
+models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
